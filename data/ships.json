@@ -1,20 +1,20 @@
 {
   "seededAt": "2026-11-23T01:20:00Z",
-  "lastCheckedAt": "2026-12-24T22:36:11.794Z",
+  "lastCheckedAt": "2026-12-25T05:11:58.779Z",
   "liveWindowHours": 24,
   "feeds": [
     {
       "id": "digitraffic",
       "ok": true,
       "skipped": false,
-      "heard": 841,
+      "heard": 824,
       "matches": 0
     },
     {
       "id": "kystverket",
       "ok": true,
       "skipped": false,
-      "heard": 3341,
+      "heard": 3355,
       "matches": 0
     },
     {
